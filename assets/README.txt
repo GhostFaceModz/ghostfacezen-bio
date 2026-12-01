@@ -13,6 +13,7 @@ ghostgames-icon.png / @2x.webp — GhostGames app icon (192px + 384px 2x), from 
 ghostchat-icon.png / @2x.webp  — GhostChat app icon (192px + 384px 2x), from ghostchat.pro/icon-512.png.
 ghostlinks-icon.png / @2x.webp — GhostLinks app icon (192px + 384px 2x), from ghostfacemodz.github.io/ghostlinks/assets/brand/icon-512.png.
 ghostbot-icon.png / @2x.webp   — GhostBot Discord avatar (192px + 384px 2x), from the public Discord application icon.
+ghostvpn-icon.png / @2x.webp   — GhostVPN app icon (192px + 384px 2x), from GhostFaceModz/GhostVPN assets/brand/app-icon-1024.png.
 discord-icon.webp — ZenClipsDaily x GhostApps Discord server icon (animated WebP, 256px), downloaded from the Discord CDN via the public invite. Used as the profile avatar.
 discord-icon.png  — same icon, static PNG (450px). Fallback for browsers without WebP, and the favicon.
 cover.svg         — placeholder artwork shown until YouTube's thumbnail loads.
